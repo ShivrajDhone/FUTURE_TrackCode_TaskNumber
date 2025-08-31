@@ -1,0 +1,54 @@
+/* Navbar Base */
+.custom-navbar {
+  background: #f3f3f3;
+  padding: 15px 0;
+  font-family: "Arial", sans-serif;
+}
+
+/* Logo Style */
+.logo-text {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #000;
+  text-transform: uppercase;
+}
+
+/* Nav Links */
+.navbar-nav .nav-link {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333 !important;
+  margin: 0 12px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Hover & Active Underline */
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  background-color: #00bfa6;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  width: 50%;
+}
+
+/* Dropdown menu styling */
+.dropdown-menu {
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.dropdown-item:hover {
+  background-color: #00bfa6;
+  color: #fff;
+}

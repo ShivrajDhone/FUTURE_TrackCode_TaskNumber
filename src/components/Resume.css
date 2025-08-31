@@ -1,0 +1,49 @@
+.resume-header {
+  background: linear-gradient(135deg, #007bff, #00c3ff);
+  color: white;
+  padding: 40px 20px;
+  border-radius: 0 0 20px 20px;
+}
+
+.resume-header h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.resume-header h4 {
+  font-weight: 300;
+  margin-bottom: 10px;
+}
+
+.about-section {
+  max-width: 800px;
+}
+
+.skills-section .progress {
+  height: 20px;
+  border-radius: 10px;
+  background: #e9ecef;
+}
+
+.skills-section .progress-bar {
+  background: #007bff;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.project-card {
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  background: #f8f9fa;
+}
+
+footer {
+  background: #1a2a44;
+  color: white;
+  margin-top: 40px;
+}

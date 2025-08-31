@@ -1,0 +1,25 @@
+.skills-section {
+  background: #f8f9fa;
+}
+
+.skills-section h2 {
+  font-weight: bold;
+}
+
+.skills-section .progress {
+  background-color: #e9ecef;
+  border-radius: 50px;
+}
+
+.skills-section .progress-bar {
+  border-radius: 50px;
+  transition: width 1s ease;
+}
+
+.text-purple {
+  color: #7952b3 !important;
+}
+
+.text-cyan {
+  color: #61dbfb !important;
+}
